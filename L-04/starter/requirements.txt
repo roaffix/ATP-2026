@@ -1,0 +1,4 @@
+# Minimum optional Streamlit scaffold. Add only the libraries used by your project.
+streamlit>=1.40,<2
+pandas>=2.0,<4
+pytest>=8,<10
